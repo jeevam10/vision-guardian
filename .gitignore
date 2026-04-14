@@ -1,0 +1,16 @@
+.idea/
+.vscode/
+__pycache__/
+*.pyc
+*.pyo
+
+# Local model assets and archives
+*.pt
+*.pb
+*.pbtxt
+*.tar.gz
+ssd_mobilenet_v2_coco_2018_03_29/
+ssd_mobilenet_v3_large_coco_2020_01_14/
+
+# Generated or local test artifacts
+test_image.jpg
